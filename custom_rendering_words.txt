@@ -26,8 +26,8 @@
 # 音频格式简化
 Dolby Digital Plus 2.0 => DDP2.0
 Dolby Digital Plus => DDP
-Dolby Digital 2.0 => DD2.0
-Dolby Digital => DD
+Dolby Digital 2.0 => AC3 2.0
+Dolby Digital => AC3
 # ── 三、来源 / Rip 类型归一 ──
 # Rip 来源类型标准化
 Ultra HDTV\.Rip => UHDRip
