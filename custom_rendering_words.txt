@@ -24,7 +24,7 @@
 (?i)(?<![A-Za-z])HFR(?![A-Za-z])(?!\.?60fps) => HFR.60fps
 # ── 二、音频归一（Dolby Digital → DD / DDP） ──
 # 音频格式简化
-Dolby Digital Plus 2.0 => DDP2.0
+Dolby Digital Plus 2.0 => DDP 2.0
 Dolby Digital Plus => DDP
 Dolby Digital 2.0 => AC3 2.0
 Dolby Digital => AC3
