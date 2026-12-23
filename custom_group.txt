@@ -31,7 +31,7 @@ TVING
 Viu
 YouTube
 ViuTV
-# ── 二、压制/发布组（127）──
+# ── 二、压制/发布组（128）──
 LGNB@oSpecialCN
 HDHIVE
 HiveWeb
@@ -159,6 +159,7 @@ yoyola@CHDBits
 猎户发布组
 Audies
 FGTWeb
+PFDIY
 # ── 三、字幕组/汉化组（157）──
 冷番补完字幕组
 白恋字幕组
