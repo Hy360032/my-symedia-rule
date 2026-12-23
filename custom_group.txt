@@ -38,6 +38,7 @@ HiveWeb
 FROGWeb
 CSWEB
 PFWEB
+PFDIY
 AISR
 SRENIX
 Nest@ADE
@@ -159,7 +160,6 @@ yoyola@CHDBits
 猎户发布组
 Audies
 FGTWeb
-PFDIY
 # ── 三、字幕组/汉化组（157）──
 冷番补完字幕组
 白恋字幕组
